@@ -1,7 +1,7 @@
 {
   "source": "matomo",
   "extractorVersion": 3,
-  "updatedAt": "2026-12-02T02:10:48.072Z",
+  "updatedAt": "2026-12-02T12:26:40.974Z",
   "days": [
     {
       "date": "2026-09-01",
@@ -4885,13 +4885,44 @@
     },
     {
       "date": "2026-12-02",
-      "views": 0,
-      "visits": 0,
-      "visitors": 0,
+      "views": 2,
+      "visits": 2,
+      "visitors": 2,
       "clicks": 0,
-      "section": [],
-      "faq": [],
-      "scroll": []
+      "section": [
+        {
+          "label": "Sektionsklik (uden sektionsnavn)",
+          "count": 1
+        }
+      ],
+      "faq": [
+        {
+          "label": "mad | Er der mad og drikke til generalforsamlingen?",
+          "count": 1
+        },
+        {
+          "label": "personvalg | Er arbejdet honoreret?",
+          "count": 1
+        },
+        {
+          "label": "tid | Hvad koster det at deltage?",
+          "count": 1
+        },
+        {
+          "label": "transport | Hvilke udgifter kan jeg få refunderet?",
+          "count": 1
+        },
+        {
+          "label": "transport | Hvordan booker jeg overnatning?",
+          "count": 2
+        }
+      ],
+      "scroll": [
+        {
+          "label": "Scrollhændelser (uden dybde)",
+          "count": 4
+        }
+      ]
     }
   ]
 }
