@@ -1,7 +1,7 @@
 {
   "source": "matomo",
   "extractorVersion": 3,
-  "updatedAt": "2026-12-02T12:26:40.974Z",
+  "updatedAt": "2026-12-03T07:03:48.580Z",
   "days": [
     {
       "date": "2026-09-01",
@@ -4885,17 +4885,25 @@
     },
     {
       "date": "2026-12-02",
-      "views": 2,
-      "visits": 2,
-      "visitors": 2,
+      "views": 7,
+      "visits": 5,
+      "visitors": 5,
       "clicks": 0,
       "section": [
         {
           "label": "Sektionsklik (uden sektionsnavn)",
-          "count": 1
+          "count": 2
         }
       ],
       "faq": [
+        {
+          "label": "tid | Hvad koster det at deltage?",
+          "count": 2
+        },
+        {
+          "label": "transport | Hvilke udgifter kan jeg få refunderet?",
+          "count": 2
+        },
         {
           "label": "mad | Er der mad og drikke til generalforsamlingen?",
           "count": 1
@@ -4905,11 +4913,11 @@
           "count": 1
         },
         {
-          "label": "tid | Hvad koster det at deltage?",
+          "label": "tid | Hvornår og hvor holdes generalforsamlingen GF27?",
           "count": 1
         },
         {
-          "label": "transport | Hvilke udgifter kan jeg få refunderet?",
+          "label": "tilmelding | Hvordan kan jeg deltage, hvis de fysiske pladser bliver udsolgt?",
           "count": 1
         },
         {
@@ -4920,9 +4928,19 @@
       "scroll": [
         {
           "label": "Scrollhændelser (uden dybde)",
-          "count": 4
+          "count": 6
         }
       ]
+    },
+    {
+      "date": "2026-12-03",
+      "views": 0,
+      "visits": 0,
+      "visitors": 0,
+      "clicks": 0,
+      "section": [],
+      "faq": [],
+      "scroll": []
     }
   ]
 }
