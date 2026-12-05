@@ -1,7 +1,7 @@
 {
   "source": "matomo",
   "extractorVersion": 3,
-  "updatedAt": "2026-12-05T15:31:37.400Z",
+  "updatedAt": "2026-12-05T21:53:34.168Z",
   "days": [
     {
       "date": "2026-09-01",
@@ -5092,10 +5092,10 @@
     },
     {
       "date": "2026-12-05",
-      "views": 3,
-      "visits": 3,
-      "visitors": 3,
-      "clicks": 1,
+      "views": 4,
+      "visits": 4,
+      "visitors": 4,
+      "clicks": 2,
       "section": [
         {
           "label": "Sektionsklik (uden sektionsnavn)",
@@ -5105,22 +5105,74 @@
       "faq": [
         {
           "label": "mad | Er der mad og drikke til generalforsamlingen?",
-          "count": 1
+          "count": 2
         },
         {
           "label": "tid | Hvad koster det at deltage?",
-          "count": 1
+          "count": 2
         },
         {
           "label": "tid | Hvornår og hvor holdes generalforsamlingen GF27?",
-          "count": 1
+          "count": 2
         },
         {
           "label": "transport | Hvilke udgifter kan jeg få refunderet?",
-          "count": 1
+          "count": 2
         },
         {
           "label": "transport | Kan jeg dele et hotelværelse med en anden deltager?",
+          "count": 2
+        },
+        {
+          "label": "personvalg | Hvilke poster kan jeg stille op til?",
+          "count": 1
+        },
+        {
+          "label": "personvalg | Hvornår er der valg?",
+          "count": 1
+        },
+        {
+          "label": "personvalg | Skal jeg deltage på GF27 – generalforsamlingen, hvis jeg vil stille op?",
+          "count": 1
+        },
+        {
+          "label": "program | Hvor finder jeg program og mødemateriale?",
+          "count": 1
+        },
+        {
+          "label": "tid | Hvornår begynder generalforsamlingen?",
+          "count": 1
+        },
+        {
+          "label": "tilmelding | Hvem kan deltage?",
+          "count": 1
+        },
+        {
+          "label": "tilmelding | Hvordan kan jeg deltage i generalforsamlingen?",
+          "count": 1
+        },
+        {
+          "label": "tilmelding | Hvordan melder jeg afbud, hvis jeg ikke deltager alligevel?",
+          "count": 1
+        },
+        {
+          "label": "tilmelding | Hvordan tilmelder jeg mig?",
+          "count": 1
+        },
+        {
+          "label": "tilmelding | Hvordan ændrer jeg min tilmelding?",
+          "count": 1
+        },
+        {
+          "label": "tilmelding | Hvornår er der sidste frist for tilmelding og ændringer?",
+          "count": 1
+        },
+        {
+          "label": "transport | Hvordan booker jeg overnatning?",
+          "count": 1
+        },
+        {
+          "label": "transport | Hvordan kommer jeg til generalforsamlingen?",
           "count": 1
         },
         {
@@ -5131,7 +5183,7 @@
       "scroll": [
         {
           "label": "Scrollhændelser (uden dybde)",
-          "count": 3
+          "count": 7
         }
       ]
     }
