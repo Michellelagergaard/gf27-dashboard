@@ -1,7 +1,7 @@
 {
   "source": "matomo",
   "extractorVersion": 3,
-  "updatedAt": "2026-12-11T07:07:25.286Z",
+  "updatedAt": "2026-12-11T23:20:00.993Z",
   "days": [
     {
       "date": "2026-09-01",
@@ -5585,9 +5585,62 @@
     },
     {
       "date": "2026-12-11",
-      "views": 2,
-      "visits": 1,
-      "visitors": 1,
+      "views": 17,
+      "visits": 9,
+      "visitors": 9,
+      "clicks": 1,
+      "section": [
+        {
+          "label": "Sektionsklik (uden sektionsnavn)",
+          "count": 1
+        }
+      ],
+      "faq": [
+        {
+          "label": "personvalg | Er arbejdet honoreret?",
+          "count": 1
+        },
+        {
+          "label": "personvalg | Hvad beskæftiger bestyrelsen sig med?",
+          "count": 1
+        },
+        {
+          "label": "personvalg | Hvad beskæftiger Komité for Etik sig med?",
+          "count": 1
+        },
+        {
+          "label": "personvalg | Hvilken opgave har en kritisk revisor?",
+          "count": 1
+        },
+        {
+          "label": "personvalg | Skal jeg deltage på GF27 – generalforsamlingen, hvis jeg vil stille op?",
+          "count": 2
+        },
+        {
+          "label": "personvalg | Skal jeg have erfaring med bestyrelsesarbejde?",
+          "count": 1
+        },
+        {
+          "label": "tid | Hvornår og hvor holdes generalforsamlingen GF27?",
+          "count": 1
+        },
+        {
+          "label": "tilmelding | Hvordan tilmelder jeg mig?",
+          "count": 1
+        }
+      ],
+      "scroll": [
+        {
+          "label": "Scrollhændelser (uden dybde)",
+          "count": 7
+        }
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "views": 0,
+      "visits": 0,
+      "visitors": 0,
       "clicks": 0,
       "section": [],
       "faq": [],
