@@ -1,7 +1,7 @@
 {
   "source": "matomo",
   "extractorVersion": 3,
-  "updatedAt": "2026-12-12T07:03:54.263Z",
+  "updatedAt": "2026-12-12T22:00:14.901Z",
   "days": [
     {
       "date": "2026-09-01",
@@ -5638,13 +5638,18 @@
     },
     {
       "date": "2026-12-12",
-      "views": 0,
-      "visits": 0,
-      "visitors": 0,
+      "views": 5,
+      "visits": 3,
+      "visitors": 3,
       "clicks": 0,
       "section": [],
       "faq": [],
-      "scroll": []
+      "scroll": [
+        {
+          "label": "Scrollhændelser (uden dybde)",
+          "count": 1
+        }
+      ]
     }
   ]
 }
