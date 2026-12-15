@@ -1,7 +1,7 @@
 {
   "source": "matomo",
   "extractorVersion": 3,
-  "updatedAt": "2026-12-14T05:04:03.519Z",
+  "updatedAt": "2026-12-15T01:26:55.008Z",
   "days": [
     {
       "date": "2026-09-01",
@@ -5663,6 +5663,35 @@
     },
     {
       "date": "2026-12-14",
+      "views": 8,
+      "visits": 6,
+      "visitors": 5,
+      "clicks": 1,
+      "section": [
+        {
+          "label": "Sektionsklik (uden sektionsnavn)",
+          "count": 1
+        }
+      ],
+      "faq": [
+        {
+          "label": "tilmelding | Hvordan kan jeg deltage i generalforsamlingen?",
+          "count": 1
+        },
+        {
+          "label": "tilmelding | Hvordan tilmelder jeg mig?",
+          "count": 1
+        }
+      ],
+      "scroll": [
+        {
+          "label": "Scrollhændelser (uden dybde)",
+          "count": 9
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
       "views": 0,
       "visits": 0,
       "visitors": 0,
