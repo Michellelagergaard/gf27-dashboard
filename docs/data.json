@@ -1,7 +1,7 @@
 {
   "source": "matomo",
   "extractorVersion": 3,
-  "updatedAt": "2026-12-16T17:06:51.124Z",
+  "updatedAt": "2026-12-16T22:12:07.279Z",
   "days": [
     {
       "date": "2026-09-01",
@@ -5737,13 +5737,28 @@
     },
     {
       "date": "2026-12-16",
-      "views": 0,
-      "visits": 0,
-      "visitors": 0,
+      "views": 3,
+      "visits": 3,
+      "visitors": 3,
       "clicks": 0,
-      "section": [],
-      "faq": [],
-      "scroll": []
+      "section": [
+        {
+          "label": "Sektionsklik (uden sektionsnavn)",
+          "count": 1
+        }
+      ],
+      "faq": [
+        {
+          "label": "transport | Hvordan booker jeg overnatning?",
+          "count": 1
+        }
+      ],
+      "scroll": [
+        {
+          "label": "Scrollhændelser (uden dybde)",
+          "count": 3
+        }
+      ]
     }
   ]
 }
