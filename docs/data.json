@@ -1,7 +1,7 @@
 {
   "source": "matomo",
   "extractorVersion": 3,
-  "updatedAt": "2026-12-16T22:12:07.279Z",
+  "updatedAt": "2026-12-17T12:54:23.740Z",
   "days": [
     {
       "date": "2026-09-01",
@@ -5737,9 +5737,9 @@
     },
     {
       "date": "2026-12-16",
-      "views": 3,
-      "visits": 3,
-      "visitors": 3,
+      "views": 5,
+      "visits": 5,
+      "visitors": 4,
       "clicks": 0,
       "section": [
         {
@@ -5749,6 +5749,26 @@
       ],
       "faq": [
         {
+          "label": "mad | Er der mad og drikke til generalforsamlingen?",
+          "count": 1
+        },
+        {
+          "label": "program | Hvor finder jeg program og mødemateriale?",
+          "count": 1
+        },
+        {
+          "label": "tid | Hvad koster det at deltage?",
+          "count": 1
+        },
+        {
+          "label": "tid | Hvornår begynder generalforsamlingen?",
+          "count": 1
+        },
+        {
+          "label": "tid | Hvornår og hvor holdes generalforsamlingen GF27?",
+          "count": 1
+        },
+        {
           "label": "transport | Hvordan booker jeg overnatning?",
           "count": 1
         }
@@ -5756,7 +5776,64 @@
       "scroll": [
         {
           "label": "Scrollhændelser (uden dybde)",
-          "count": 3
+          "count": 9
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "views": 8,
+      "visits": 5,
+      "visitors": 5,
+      "clicks": 1,
+      "section": [
+        {
+          "label": "Sektionsklik (uden sektionsnavn)",
+          "count": 1
+        }
+      ],
+      "faq": [
+        {
+          "label": "tid | Hvad koster det at deltage?",
+          "count": 2
+        },
+        {
+          "label": "mad | Er der mad og drikke til generalforsamlingen?",
+          "count": 1
+        },
+        {
+          "label": "program | Hvor finder jeg program og mødemateriale?",
+          "count": 1
+        },
+        {
+          "label": "tid | Hvornår og hvor holdes generalforsamlingen GF27?",
+          "count": 1
+        },
+        {
+          "label": "tilmelding | Hvordan kan jeg deltage i generalforsamlingen?",
+          "count": 1
+        },
+        {
+          "label": "tilmelding | Hvornår er der sidste frist for tilmelding og ændringer?",
+          "count": 1
+        },
+        {
+          "label": "transport | Hvilke udgifter kan jeg få refunderet?",
+          "count": 1
+        },
+        {
+          "label": "transport | Hvordan kommer jeg til generalforsamlingen?",
+          "count": 1
+        },
+        {
+          "label": "transport | Kan jeg dele et hotelværelse med en anden deltager?",
+          "count": 1
+        }
+      ],
+      "scroll": [
+        {
+          "label": "Scrollhændelser (uden dybde)",
+          "count": 9
         }
       ]
     }
