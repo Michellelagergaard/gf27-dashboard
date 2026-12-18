@@ -1,7 +1,7 @@
 {
   "source": "matomo",
   "extractorVersion": 3,
-  "updatedAt": "2026-12-17T18:59:50.295Z",
+  "updatedAt": "2026-12-18T12:34:42.790Z",
   "days": [
     {
       "date": "2026-09-01",
@@ -5782,7 +5782,7 @@
     },
     {
       "date": "2026-12-17",
-      "views": 8,
+      "views": 9,
       "visits": 5,
       "visitors": 5,
       "clicks": 1,
@@ -5795,6 +5795,14 @@
       "faq": [
         {
           "label": "tid | Hvad koster det at deltage?",
+          "count": 3
+        },
+        {
+          "label": "tid | Hvornår og hvor holdes generalforsamlingen GF27?",
+          "count": 2
+        },
+        {
+          "label": "tilmelding | Hvornår er der sidste frist for tilmelding og ændringer?",
           "count": 2
         },
         {
@@ -5802,11 +5810,19 @@
           "count": 1
         },
         {
+          "label": "personvalg | Hvem kan stille op?",
+          "count": 1
+        },
+        {
+          "label": "personvalg | Hvornår er der valg?",
+          "count": 1
+        },
+        {
           "label": "program | Hvor finder jeg program og mødemateriale?",
           "count": 1
         },
         {
-          "label": "tid | Hvornår og hvor holdes generalforsamlingen GF27?",
+          "label": "tid | Hvornår begynder generalforsamlingen?",
           "count": 1
         },
         {
@@ -5814,7 +5830,7 @@
           "count": 1
         },
         {
-          "label": "tilmelding | Hvornår er der sidste frist for tilmelding og ændringer?",
+          "label": "tilmelding | Hvordan melder jeg afbud, hvis jeg ikke deltager alligevel?",
           "count": 1
         },
         {
@@ -5833,9 +5849,19 @@
       "scroll": [
         {
           "label": "Scrollhændelser (uden dybde)",
-          "count": 9
+          "count": 13
         }
       ]
+    },
+    {
+      "date": "2026-12-18",
+      "views": 0,
+      "visits": 0,
+      "visitors": 0,
+      "clicks": 0,
+      "section": [],
+      "faq": [],
+      "scroll": []
     }
   ]
 }
