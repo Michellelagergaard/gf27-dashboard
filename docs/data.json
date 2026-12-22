@@ -1,7 +1,7 @@
 {
   "source": "matomo",
   "extractorVersion": 3,
-  "updatedAt": "2026-12-22T13:53:29.908Z",
+  "updatedAt": "2026-12-22T20:24:54.002Z",
   "days": [
     {
       "date": "2026-09-01",
@@ -5940,10 +5940,10 @@
     },
     {
       "date": "2026-12-22",
-      "views": 2,
-      "visits": 1,
-      "visitors": 1,
-      "clicks": 1,
+      "views": 3,
+      "visits": 2,
+      "visitors": 2,
+      "clicks": 2,
       "section": [
         {
           "label": "Sektionsklik (uden sektionsnavn)",
@@ -5952,6 +5952,10 @@
       ],
       "faq": [
         {
+          "label": "tid | Hvad koster det at deltage?",
+          "count": 1
+        },
+        {
           "label": "tid | Hvornår og hvor holdes generalforsamlingen GF27?",
           "count": 1
         }
@@ -5959,7 +5963,7 @@
       "scroll": [
         {
           "label": "Scrollhændelser (uden dybde)",
-          "count": 1
+          "count": 2
         }
       ]
     }
