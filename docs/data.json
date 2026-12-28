@@ -1,7 +1,7 @@
 {
   "source": "matomo",
   "extractorVersion": 3,
-  "updatedAt": "2026-12-27T18:52:19.009Z",
+  "updatedAt": "2026-12-28T16:27:23.205Z",
   "days": [
     {
       "date": "2026-09-01",
@@ -6013,6 +6013,16 @@
       "visits": 2,
       "visitors": 2,
       "clicks": 0,
+      "section": [],
+      "faq": [],
+      "scroll": []
+    },
+    {
+      "date": "2026-12-28",
+      "views": 8,
+      "visits": 4,
+      "visitors": 3,
+      "clicks": 1,
       "section": [],
       "faq": [],
       "scroll": []
