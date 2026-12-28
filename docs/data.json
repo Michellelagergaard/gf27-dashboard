@@ -1,7 +1,7 @@
 {
   "source": "matomo",
   "extractorVersion": 3,
-  "updatedAt": "2026-12-28T16:27:23.205Z",
+  "updatedAt": "2026-12-28T23:49:02.900Z",
   "days": [
     {
       "date": "2026-09-01",
@@ -6019,10 +6019,58 @@
     },
     {
       "date": "2026-12-28",
-      "views": 8,
-      "visits": 4,
-      "visitors": 3,
+      "views": 9,
+      "visits": 5,
+      "visitors": 4,
       "clicks": 1,
+      "section": [],
+      "faq": [
+        {
+          "label": "personvalg | Er arbejdet honoreret?",
+          "count": 1
+        },
+        {
+          "label": "personvalg | Hvad beskæftiger Komité for Etik sig med?",
+          "count": 2
+        },
+        {
+          "label": "personvalg | Hvem kan stille op?",
+          "count": 1
+        },
+        {
+          "label": "personvalg | Hvilken opgave har en kritisk revisor?",
+          "count": 1
+        },
+        {
+          "label": "personvalg | Hvilke poster kan jeg stille op til?",
+          "count": 1
+        },
+        {
+          "label": "personvalg | Hvornår er der valg?",
+          "count": 1
+        },
+        {
+          "label": "transport | Hvilke udgifter kan jeg få refunderet?",
+          "count": 1
+        },
+        {
+          "label": "transport | Kan jeg dele et hotelværelse med en anden deltager?",
+          "count": 1
+        }
+      ],
+      "scroll": [
+        {
+          "label": "Scrollhændelser (uden dybde)",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "views": 0,
+      "visits": 0,
+      "visitors": 0,
+      "clicks": 0,
       "section": [],
       "faq": [],
       "scroll": []
