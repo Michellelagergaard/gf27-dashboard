@@ -1,7 +1,7 @@
 {
   "source": "matomo",
   "extractorVersion": 3,
-  "updatedAt": "2026-12-28T23:49:02.900Z",
+  "updatedAt": "2026-12-29T14:55:42.019Z",
   "days": [
     {
       "date": "2026-09-01",
@@ -6067,13 +6067,23 @@
     },
     {
       "date": "2026-12-29",
-      "views": 0,
-      "visits": 0,
-      "visitors": 0,
+      "views": 1,
+      "visits": 1,
+      "visitors": 1,
       "clicks": 0,
       "section": [],
-      "faq": [],
-      "scroll": []
+      "faq": [
+        {
+          "label": "transport | Hvordan kommer jeg til generalforsamlingen?",
+          "count": 1
+        }
+      ],
+      "scroll": [
+        {
+          "label": "Scrollhændelser (uden dybde)",
+          "count": 2
+        }
+      ]
     }
   ]
 }
