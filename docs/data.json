@@ -1,7 +1,7 @@
 {
   "source": "matomo",
   "extractorVersion": 3,
-  "updatedAt": "2026-12-29T21:12:04.119Z",
+  "updatedAt": "2026-12-30T14:11:32.638Z",
   "days": [
     {
       "date": "2026-09-01",
@@ -6068,8 +6068,8 @@
     {
       "date": "2026-12-29",
       "views": 4,
-      "visits": 4,
-      "visitors": 4,
+      "visits": 3,
+      "visitors": 3,
       "clicks": 0,
       "section": [],
       "faq": [
@@ -6084,6 +6084,16 @@
           "count": 6
         }
       ]
+    },
+    {
+      "date": "2026-12-30",
+      "views": 0,
+      "visits": 0,
+      "visitors": 0,
+      "clicks": 0,
+      "section": [],
+      "faq": [],
+      "scroll": []
     }
   ]
 }
